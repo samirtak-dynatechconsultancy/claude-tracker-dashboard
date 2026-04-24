@@ -298,6 +298,6 @@ def get_db():
         )
     )
     if has_supabase:
-        from .db_supabase import SupabaseDB
+        from db_supabase import SupabaseDB
         return SupabaseDB()
     return DB(db_path())

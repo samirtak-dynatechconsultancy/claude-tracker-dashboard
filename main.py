@@ -42,8 +42,8 @@ try:
 except ImportError:
     pass  # python-dotenv is optional in dev
 
-from . import __version__
-from .db import get_db
+__version__ = "0.1.0"
+from db import get_db
 
 logger = logging.getLogger("backend")
 
